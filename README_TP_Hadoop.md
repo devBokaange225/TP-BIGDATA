@@ -192,8 +192,6 @@ Les fichiers de configuration utilisés sont les suivants :
 
 **Point important :** le facteur de réplication est fixé à `1`, car le cluster du TP ne comporte qu'un seul DataNode.
 
-**Erreur rencontrée et corrigée :** une balise `<configuration>` en double avait été introduite dans `yarn-site.xml`. Une balise ouvrante en trop a été supprimée afin de rendre le fichier XML valide.
-
 ### 2.7 Création des dossiers, formatage de HDFS et démarrage
 
 ```bash
