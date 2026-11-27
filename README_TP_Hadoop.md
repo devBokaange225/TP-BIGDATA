@@ -791,9 +791,9 @@ MapReduce peut être lent pour les traitements itératifs, car les résultats in
 
 ## Conclusion
 
-Ce TP a permis de découvrir l'architecture Hadoop et de mettre en pratique ses principaux composants. L'installation pseudo-distribuée a permis de démarrer HDFS et YARN, de manipuler les fichiers dans HDFS et de suivre l'exécution des applications.
+Ce TP m'a permis de découvrir l'architecture Hadoop et de mettre en pratique ses principaux composants. L'installation pseudo-distribuée a permis de démarrer HDFS et YARN, de manipuler les fichiers dans HDFS et de suivre l'exécution des applications.
 
-Les exercices MapReduce ont permis de mettre en œuvre plusieurs traitements en Python : comptage de mots, calcul du chiffre d'affaires par ville, recherche de températures maximales, calcul de moyennes avec Combiner, création d'un index inversé et exécution avec plusieurs Reducers.
+Les exercices MapReduce m'ont permis de mettre en œuvre plusieurs traitements en Python : comptage de mots, calcul du chiffre d'affaires par ville, recherche de températures maximales, calcul de moyennes avec Combiner, création d'un index inversé et exécution avec plusieurs Reducers.
 
-Le TP a également permis de comprendre l'intérêt du stockage distribué, du traitement parallèle, de la localité des données et de la répartition des tâches.
+Le TP m'a également permis de comprendre l'intérêt du stockage distribué, du traitement parallèle, de la localité des données et de la répartition des tâches.
 
