@@ -9,21 +9,6 @@
 
 ## PARTIE 1 — Présentation des clusters et de Hadoop
 
-### Notions étudiées
-
-Un **cluster** est un ensemble d'ordinateurs, appelés *nœuds*, reliés par un réseau et coordonnés pour travailler comme un seul système.
-
-Les principaux avantages d'un cluster sont :
-- **Le stockage distribué :** répartir de grandes quantités de données sur plusieurs machines.
-- **Le traitement parallèle :** répartir les calculs entre plusieurs nœuds.
-- **La tolérance aux pannes :** continuer certaines opérations lorsqu'un nœud tombe en panne, si le cluster est configuré avec les mécanismes de réplication et de reprise nécessaires.
-
-### Scalabilité verticale et horizontale
-
-- **Scalabilité verticale (scale-up) :** augmenter les ressources d'une machine existante, par exemple sa mémoire vive, son processeur ou son stockage.
-- **Scalabilité horizontale (scale-out) :** ajouter de nouvelles machines au cluster.
-
-Hadoop exploite principalement la **scalabilité horizontale** : il est possible d'ajouter des nœuds pour augmenter les capacités de stockage et de traitement.
 
 ### Présentation d'Apache Hadoop
 
